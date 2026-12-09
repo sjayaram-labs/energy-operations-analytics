@@ -1,0 +1,601 @@
+Case_ID,Opened_Date,Closed_Date,Month,Region,Service_Type,Account_Type,Billing_Issue,Estimated_Read_Flag,Priority,Case_Status,Resolution_Days,SLA_Target_Days,SLA_Met,Customer_Contacts
+EOA-0001,2026-11-24,2026-12-01,Nov,Wales,Home Move,Smart Meter,Tariff Query,No,Low,Resolved,7.0,7,Yes,2
+EOA-0002,2026-01-17,2026-01-22,Jan,Wales,Home Move,Smart Meter,Estimated Read,Yes,Medium,Resolved,5.0,5,Yes,4
+EOA-0003,2026-04-23,2026-04-29,Apr,Midlands,Billing Query,Smart Meter,Final Bill Delay,No,High,Resolved,6.0,2,No,3
+EOA-0004,2026-02-22,2026-02-28,Feb,Wales,Home Move,Standard,Estimated Read,Yes,Medium,Resolved,6.0,5,No,1
+EOA-0005,2026-07-13,,Jul,Midlands,Home Move,Smart Meter,Final Bill Delay,No,Medium,Open,,5,No,2
+EOA-0006,2026-02-10,2026-02-15,Feb,South,Payment Support,Prepayment,No Issue,No,Low,Resolved,5.0,7,Yes,2
+EOA-0007,2026-11-28,2026-12-04,Nov,Wales,Home Move,Standard,Account Transfer,No,Medium,Resolved,6.0,5,No,1
+EOA-0008,2026-06-16,2026-06-26,Jun,Wales,Payment Support,Prepayment,Tariff Query,No,Low,Resolved,10.0,7,No,1
+EOA-0009,2026-06-11,2026-06-17,Jun,Wales,Home Move,Smart Meter,Account Transfer,No,High,Resolved,6.0,2,No,2
+EOA-0010,2026-10-27,,Oct,Scotland,Billing Query,Standard,Account Transfer,No,Low,Escalated,,7,No,2
+EOA-0011,2026-01-25,2026-01-27,Jan,Wales,Account Update,Smart Meter,Estimated Read,Yes,Low,Resolved,2.0,7,Yes,2
+EOA-0012,2026-09-28,2026-10-06,Sep,South,Billing Query,Standard,Account Transfer,No,High,Resolved,8.0,2,No,3
+EOA-0013,2026-05-31,,May,North,Billing Query,Prepayment,Final Bill Delay,No,High,Open,,2,No,2
+EOA-0014,2026-06-02,2026-06-06,Jun,North,Payment Support,Prepayment,Account Transfer,No,Low,Resolved,4.0,7,Yes,3
+EOA-0015,2026-06-15,,Jun,South,Billing Query,Standard,Estimated Read,Yes,Low,Escalated,,7,No,2
+EOA-0016,2026-01-30,2026-02-06,Jan,Midlands,Billing Query,Standard,Account Transfer,No,Low,Resolved,7.0,7,Yes,1
+EOA-0017,2026-09-01,2026-09-11,Sep,Midlands,Account Update,Prepayment,Estimated Read,Yes,Medium,Resolved,10.0,5,No,2
+EOA-0018,2026-06-09,,Jun,North,Billing Query,Prepayment,Tariff Query,No,Low,Open,,7,No,1
+EOA-0019,2026-10-11,2026-10-16,Oct,South,Billing Query,Standard,Estimated Read,Yes,Low,Resolved,5.0,7,Yes,3
+EOA-0020,2026-09-21,2026-09-30,Sep,Scotland,Billing Query,Smart Meter,Tariff Query,No,Low,Resolved,9.0,7,No,1
+EOA-0021,2026-04-08,2026-04-11,Apr,North,Home Move,Standard,Tariff Query,No,Low,Resolved,3.0,7,Yes,3
+EOA-0022,2026-07-26,2026-07-31,Jul,Scotland,Payment Support,Standard,Tariff Query,No,Low,Resolved,5.0,7,Yes,2
+EOA-0023,2026-02-08,2026-02-13,Feb,Midlands,Billing Query,Standard,No Issue,No,Medium,Resolved,5.0,5,Yes,3
+EOA-0024,2026-07-28,2026-07-29,Jul,South,Billing Query,Smart Meter,Estimated Read,Yes,Low,Resolved,1.0,7,Yes,1
+EOA-0025,2026-05-27,2026-06-05,May,North,Billing Query,Prepayment,No Issue,No,High,Resolved,9.0,2,No,2
+EOA-0026,2026-10-05,2026-10-11,Oct,Wales,Home Move,Standard,Final Bill Delay,No,Low,Resolved,6.0,7,Yes,2
+EOA-0027,2026-04-06,2026-04-10,Apr,Wales,Home Move,Prepayment,Estimated Read,Yes,High,Resolved,4.0,2,No,3
+EOA-0028,2026-01-21,2026-01-24,Jan,Midlands,Meter Reading,Smart Meter,Final Bill Delay,No,Medium,Resolved,3.0,5,Yes,3
+EOA-0029,2026-07-22,,Jul,North,Home Move,Smart Meter,Tariff Query,No,Medium,Escalated,,5,No,3
+EOA-0030,2026-11-15,2026-11-19,Nov,Midlands,Account Update,Smart Meter,No Issue,No,Low,Resolved,4.0,7,Yes,3
+EOA-0031,2026-05-26,2026-06-03,May,Wales,Home Move,Smart Meter,Tariff Query,Yes,Medium,Resolved,8.0,5,No,1
+EOA-0032,2026-02-23,2026-02-25,Feb,Wales,Account Update,Standard,Estimated Read,Yes,Low,Resolved,2.0,7,Yes,2
+EOA-0033,2026-06-25,2026-07-03,Jun,Scotland,Home Move,Smart Meter,Account Transfer,No,Low,Resolved,8.0,7,No,1
+EOA-0034,2026-01-23,2026-01-27,Jan,North,Home Move,Standard,Tariff Query,No,Medium,Resolved,4.0,5,Yes,1
+EOA-0035,2026-02-08,2026-02-10,Feb,North,Account Update,Smart Meter,Tariff Query,No,Low,Resolved,2.0,7,Yes,2
+EOA-0036,2026-07-06,,Jul,Wales,Account Update,Smart Meter,Tariff Query,No,High,Open,,2,No,1
+EOA-0037,2026-11-14,2026-11-19,Nov,Midlands,Payment Support,Prepayment,No Issue,No,Low,Resolved,5.0,7,Yes,2
+EOA-0038,2026-06-20,2026-06-27,Jun,Scotland,Payment Support,Standard,Final Bill Delay,No,Medium,Resolved,7.0,5,No,3
+EOA-0039,2026-08-29,2026-09-05,Aug,Midlands,Billing Query,Smart Meter,Tariff Query,No,Medium,Resolved,7.0,5,No,1
+EOA-0040,2026-06-18,2026-06-23,Jun,Wales,Billing Query,Smart Meter,Estimated Read,Yes,Medium,Resolved,5.0,5,Yes,1
+EOA-0041,2026-01-15,,Jan,North,Home Move,Prepayment,No Issue,No,Low,Escalated,,7,No,1
+EOA-0042,2026-08-11,,Aug,North,Billing Query,Prepayment,Tariff Query,No,Low,Escalated,,7,No,2
+EOA-0043,2026-08-12,2026-08-15,Aug,North,Home Move,Prepayment,No Issue,No,Medium,Resolved,3.0,5,Yes,1
+EOA-0044,2026-06-19,,Jun,Scotland,Meter Reading,Smart Meter,Tariff Query,No,Low,Open,,7,No,1
+EOA-0045,2026-07-26,2026-07-27,Jul,Wales,Meter Reading,Smart Meter,Account Transfer,No,Low,Resolved,1.0,7,Yes,2
+EOA-0046,2026-07-27,2026-07-28,Jul,Scotland,Meter Reading,Smart Meter,Estimated Read,Yes,Low,Resolved,1.0,7,Yes,2
+EOA-0047,2026-08-15,,Aug,Wales,Meter Reading,Smart Meter,Account Transfer,No,Medium,Escalated,,5,No,1
+EOA-0048,2026-02-17,2026-02-20,Feb,Scotland,Payment Support,Prepayment,Tariff Query,No,Medium,Resolved,3.0,5,Yes,2
+EOA-0049,2026-02-07,2026-02-12,Feb,North,Billing Query,Standard,No Issue,No,Medium,Resolved,5.0,5,Yes,1
+EOA-0050,2026-08-06,2026-08-11,Aug,Midlands,Home Move,Smart Meter,Tariff Query,No,Medium,Resolved,5.0,5,Yes,2
+EOA-0051,2026-09-29,,Sep,Wales,Account Update,Smart Meter,Account Transfer,No,High,Open,,2,No,1
+EOA-0052,2026-10-08,2026-10-12,Oct,South,Billing Query,Prepayment,Estimated Read,Yes,High,Resolved,4.0,2,No,1
+EOA-0053,2026-09-06,2026-09-10,Sep,Midlands,Meter Reading,Standard,Final Bill Delay,No,Low,Resolved,4.0,7,Yes,3
+EOA-0054,2026-04-29,2026-05-02,Apr,North,Billing Query,Standard,Estimated Read,Yes,Low,Resolved,3.0,7,Yes,3
+EOA-0055,2026-08-04,2026-08-11,Aug,South,Billing Query,Smart Meter,Tariff Query,No,High,Resolved,7.0,2,No,1
+EOA-0056,2026-07-19,2026-07-20,Jul,Midlands,Payment Support,Smart Meter,No Issue,No,Low,Resolved,1.0,7,Yes,1
+EOA-0057,2026-08-12,,Aug,Wales,Billing Query,Prepayment,Final Bill Delay,No,Medium,Open,,5,No,3
+EOA-0058,2026-01-14,2026-01-15,Jan,South,Account Update,Smart Meter,Account Transfer,No,Medium,Resolved,1.0,5,Yes,2
+EOA-0059,2026-06-17,2026-06-20,Jun,North,Home Move,Smart Meter,Final Bill Delay,No,Medium,Resolved,3.0,5,Yes,3
+EOA-0060,2026-01-10,2026-01-13,Jan,North,Payment Support,Standard,Estimated Read,Yes,High,Resolved,3.0,2,No,4
+EOA-0061,2026-05-07,2026-05-14,May,Midlands,Home Move,Smart Meter,Estimated Read,Yes,Low,Resolved,7.0,7,Yes,2
+EOA-0062,2026-05-12,2026-05-14,May,South,Payment Support,Standard,Estimated Read,Yes,Medium,Resolved,2.0,5,Yes,4
+EOA-0063,2026-10-24,,Oct,Midlands,Home Move,Standard,Final Bill Delay,No,Medium,Escalated,,5,No,3
+EOA-0064,2026-10-31,,Oct,Wales,Meter Reading,Standard,Account Transfer,No,Low,Open,,7,No,1
+EOA-0065,2026-06-27,2026-07-01,Jun,Scotland,Meter Reading,Smart Meter,Tariff Query,Yes,Low,Resolved,4.0,7,Yes,1
+EOA-0066,2026-11-22,2026-11-28,Nov,Wales,Account Update,Smart Meter,Final Bill Delay,No,Low,Resolved,6.0,7,Yes,2
+EOA-0067,2026-08-27,,Aug,North,Billing Query,Smart Meter,Tariff Query,No,Low,Open,,7,No,1
+EOA-0068,2026-08-19,2026-08-28,Aug,Midlands,Billing Query,Smart Meter,Account Transfer,No,Medium,Resolved,9.0,5,No,2
+EOA-0069,2026-05-13,2026-05-23,May,Scotland,Billing Query,Smart Meter,No Issue,No,Medium,Resolved,10.0,5,No,1
+EOA-0070,2026-10-12,2026-10-17,Oct,Midlands,Payment Support,Smart Meter,Tariff Query,No,Medium,Resolved,5.0,5,Yes,1
+EOA-0071,2026-10-25,,Oct,South,Billing Query,Smart Meter,Account Transfer,No,Low,Escalated,,7,No,1
+EOA-0072,2026-04-29,2026-05-05,Apr,Midlands,Home Move,Prepayment,Estimated Read,Yes,Low,Resolved,6.0,7,Yes,2
+EOA-0073,2026-09-05,2026-09-08,Sep,South,Billing Query,Standard,Account Transfer,No,Medium,Resolved,3.0,5,Yes,2
+EOA-0074,2026-06-04,,Jun,Midlands,Home Move,Prepayment,Account Transfer,No,Low,Escalated,,7,No,1
+EOA-0075,2026-09-09,2026-09-10,Sep,South,Home Move,Smart Meter,Estimated Read,Yes,Low,Resolved,1.0,7,Yes,4
+EOA-0076,2026-02-28,2026-03-06,Feb,South,Payment Support,Standard,Final Bill Delay,No,Low,Resolved,6.0,7,Yes,2
+EOA-0077,2026-05-08,,May,Scotland,Home Move,Smart Meter,Tariff Query,No,Medium,Open,,5,No,1
+EOA-0078,2026-10-29,2026-11-02,Oct,Midlands,Account Update,Smart Meter,Final Bill Delay,No,Medium,Resolved,4.0,5,Yes,3
+EOA-0079,2026-02-11,2026-02-15,Feb,South,Home Move,Standard,Estimated Read,Yes,Low,Resolved,4.0,7,Yes,1
+EOA-0080,2026-04-29,2026-05-04,Apr,Wales,Billing Query,Prepayment,Final Bill Delay,No,High,Resolved,5.0,2,No,2
+EOA-0081,2026-04-12,,Apr,North,Billing Query,Standard,Account Transfer,No,Medium,Open,,5,No,3
+EOA-0082,2026-03-26,,Mar,Scotland,Payment Support,Smart Meter,Account Transfer,No,Medium,Escalated,,5,No,1
+EOA-0083,2026-09-14,,Sep,Wales,Meter Reading,Smart Meter,Final Bill Delay,No,Medium,Open,,5,No,2
+EOA-0084,2026-01-14,2026-01-27,Jan,South,Home Move,Prepayment,No Issue,No,Medium,Resolved,13.0,5,No,1
+EOA-0085,2026-01-21,2026-01-24,Jan,Scotland,Payment Support,Prepayment,Estimated Read,Yes,Medium,Resolved,3.0,5,Yes,5
+EOA-0086,2026-09-09,2026-09-14,Sep,Scotland,Account Update,Smart Meter,Account Transfer,No,Low,Resolved,5.0,7,Yes,2
+EOA-0087,2026-07-25,2026-07-26,Jul,Wales,Payment Support,Standard,Account Transfer,No,Medium,Resolved,1.0,5,Yes,3
+EOA-0088,2026-10-05,2026-10-07,Oct,North,Billing Query,Standard,Estimated Read,Yes,Medium,Resolved,2.0,5,Yes,2
+EOA-0089,2026-05-17,2026-05-26,May,Midlands,Meter Reading,Prepayment,No Issue,No,Low,Resolved,9.0,7,No,3
+EOA-0090,2026-03-23,2026-03-28,Mar,North,Billing Query,Prepayment,Estimated Read,Yes,Low,Resolved,5.0,7,Yes,2
+EOA-0091,2026-03-20,2026-03-28,Mar,Wales,Billing Query,Standard,Tariff Query,No,Medium,Resolved,8.0,5,No,1
+EOA-0092,2026-07-16,2026-07-24,Jul,South,Home Move,Prepayment,Account Transfer,No,Medium,Resolved,8.0,5,No,2
+EOA-0093,2026-05-17,2026-05-24,May,Wales,Payment Support,Smart Meter,Final Bill Delay,No,Low,Resolved,7.0,7,Yes,2
+EOA-0094,2026-06-26,,Jun,Scotland,Billing Query,Standard,Tariff Query,No,Low,Escalated,,7,No,2
+EOA-0095,2026-07-30,,Jul,Midlands,Home Move,Smart Meter,Tariff Query,No,Medium,Open,,5,No,1
+EOA-0096,2026-01-19,2026-01-24,Jan,North,Home Move,Prepayment,No Issue,No,Low,Resolved,5.0,7,Yes,1
+EOA-0097,2026-03-15,2026-03-21,Mar,North,Billing Query,Smart Meter,Tariff Query,No,Low,Resolved,6.0,7,Yes,1
+EOA-0098,2026-10-01,2026-10-06,Oct,South,Billing Query,Standard,Final Bill Delay,Yes,Medium,Resolved,5.0,5,Yes,2
+EOA-0099,2026-02-16,,Feb,North,Billing Query,Standard,Estimated Read,Yes,Medium,Open,,5,No,1
+EOA-0100,2026-06-16,2026-06-22,Jun,Midlands,Payment Support,Standard,Final Bill Delay,No,Low,Resolved,6.0,7,Yes,1
+EOA-0101,2026-02-10,2026-02-13,Feb,Scotland,Meter Reading,Smart Meter,Final Bill Delay,No,Medium,Resolved,3.0,5,Yes,2
+EOA-0102,2026-01-05,2026-01-13,Jan,South,Account Update,Prepayment,Account Transfer,Yes,Low,Resolved,8.0,7,No,4
+EOA-0103,2026-08-06,,Aug,North,Meter Reading,Standard,Final Bill Delay,No,Low,Escalated,,7,No,1
+EOA-0104,2026-07-15,2026-07-23,Jul,Wales,Meter Reading,Prepayment,Account Transfer,No,High,Resolved,8.0,2,No,1
+EOA-0105,2026-01-26,,Jan,Midlands,Account Update,Prepayment,Tariff Query,No,Medium,Open,,5,No,2
+EOA-0106,2026-04-08,2026-04-17,Apr,North,Meter Reading,Smart Meter,Tariff Query,No,Medium,Resolved,9.0,5,No,1
+EOA-0107,2026-08-14,,Aug,Scotland,Home Move,Standard,Final Bill Delay,No,Low,Open,,7,No,1
+EOA-0108,2026-04-13,2026-04-21,Apr,Scotland,Home Move,Smart Meter,Account Transfer,No,High,Resolved,8.0,2,No,1
+EOA-0109,2026-06-23,2026-06-28,Jun,Scotland,Payment Support,Prepayment,Account Transfer,No,Low,Resolved,5.0,7,Yes,3
+EOA-0110,2026-07-07,2026-07-09,Jul,Scotland,Home Move,Prepayment,Final Bill Delay,No,Low,Resolved,2.0,7,Yes,3
+EOA-0111,2026-07-10,,Jul,Midlands,Home Move,Prepayment,Estimated Read,Yes,Low,Open,,7,No,1
+EOA-0112,2026-02-02,2026-02-04,Feb,Scotland,Meter Reading,Standard,Account Transfer,No,Medium,Resolved,2.0,5,Yes,2
+EOA-0113,2026-02-19,2026-02-23,Feb,Wales,Billing Query,Prepayment,Account Transfer,No,Low,Resolved,4.0,7,Yes,1
+EOA-0114,2026-03-21,2026-03-22,Mar,Midlands,Account Update,Smart Meter,Tariff Query,No,Medium,Resolved,1.0,5,Yes,1
+EOA-0115,2026-08-16,2026-08-24,Aug,Scotland,Account Update,Smart Meter,No Issue,No,Low,Resolved,8.0,7,No,2
+EOA-0116,2026-04-08,2026-04-12,Apr,North,Account Update,Smart Meter,No Issue,No,Medium,Resolved,4.0,5,Yes,1
+EOA-0117,2026-05-05,,May,Wales,Account Update,Standard,Tariff Query,No,Low,Open,,7,No,1
+EOA-0118,2026-04-30,2026-05-05,Apr,Midlands,Billing Query,Prepayment,Estimated Read,Yes,High,Resolved,5.0,2,No,2
+EOA-0119,2026-05-09,2026-05-11,May,Wales,Payment Support,Smart Meter,Estimated Read,Yes,High,Resolved,2.0,2,Yes,4
+EOA-0120,2026-01-09,2026-01-13,Jan,South,Home Move,Prepayment,Estimated Read,Yes,Medium,Resolved,4.0,5,Yes,1
+EOA-0121,2026-10-31,2026-11-05,Oct,Scotland,Home Move,Prepayment,Account Transfer,No,High,Resolved,5.0,2,No,1
+EOA-0122,2026-01-16,2026-01-17,Jan,North,Home Move,Smart Meter,Account Transfer,Yes,Low,Resolved,1.0,7,Yes,1
+EOA-0123,2026-11-08,2026-11-12,Nov,Wales,Home Move,Prepayment,Estimated Read,Yes,Medium,Resolved,4.0,5,Yes,1
+EOA-0124,2026-05-31,2026-06-06,May,Midlands,Billing Query,Smart Meter,Account Transfer,No,Low,Resolved,6.0,7,Yes,1
+EOA-0125,2026-08-20,2026-08-24,Aug,South,Account Update,Smart Meter,Final Bill Delay,No,Medium,Resolved,4.0,5,Yes,2
+EOA-0126,2026-03-20,2026-03-21,Mar,Midlands,Meter Reading,Prepayment,Account Transfer,No,Low,Resolved,1.0,7,Yes,2
+EOA-0127,2026-01-31,2026-02-02,Jan,North,Meter Reading,Smart Meter,Account Transfer,No,Low,Resolved,2.0,7,Yes,2
+EOA-0128,2026-11-04,2026-11-05,Nov,South,Billing Query,Prepayment,Estimated Read,Yes,Medium,Resolved,1.0,5,Yes,2
+EOA-0129,2026-07-08,2026-07-09,Jul,Wales,Home Move,Standard,Final Bill Delay,No,Low,Resolved,1.0,7,Yes,2
+EOA-0130,2026-11-08,2026-11-12,Nov,North,Account Update,Standard,Tariff Query,No,Low,Resolved,4.0,7,Yes,1
+EOA-0131,2026-03-15,2026-03-23,Mar,Scotland,Meter Reading,Smart Meter,Final Bill Delay,No,Low,Resolved,8.0,7,No,3
+EOA-0132,2026-06-24,,Jun,Wales,Home Move,Standard,Final Bill Delay,No,Low,Escalated,,7,No,3
+EOA-0133,2026-02-11,2026-02-14,Feb,Scotland,Billing Query,Standard,Tariff Query,No,Medium,Resolved,3.0,5,Yes,1
+EOA-0134,2026-05-26,2026-05-29,May,Midlands,Meter Reading,Smart Meter,Account Transfer,No,Medium,Resolved,3.0,5,Yes,2
+EOA-0135,2026-04-19,2026-04-23,Apr,Wales,Payment Support,Prepayment,Tariff Query,No,Low,Resolved,4.0,7,Yes,1
+EOA-0136,2026-04-28,2026-05-03,Apr,North,Billing Query,Smart Meter,Tariff Query,No,Medium,Resolved,5.0,5,Yes,1
+EOA-0137,2026-10-22,2026-10-26,Oct,Wales,Billing Query,Smart Meter,Final Bill Delay,No,Medium,Resolved,4.0,5,Yes,3
+EOA-0138,2026-07-05,2026-07-09,Jul,South,Home Move,Standard,No Issue,No,Low,Resolved,4.0,7,Yes,1
+EOA-0139,2026-06-20,2026-06-26,Jun,South,Payment Support,Prepayment,Estimated Read,Yes,Medium,Resolved,6.0,5,No,3
+EOA-0140,2026-11-27,2026-12-05,Nov,North,Payment Support,Standard,Estimated Read,Yes,Low,Resolved,8.0,7,No,1
+EOA-0141,2026-11-18,2026-11-20,Nov,Wales,Billing Query,Smart Meter,Tariff Query,No,Medium,Resolved,2.0,5,Yes,1
+EOA-0142,2026-11-18,2026-11-21,Nov,North,Billing Query,Smart Meter,Final Bill Delay,No,Medium,Resolved,3.0,5,Yes,2
+EOA-0143,2026-08-25,2026-08-28,Aug,Wales,Billing Query,Prepayment,Estimated Read,Yes,Medium,Resolved,3.0,5,Yes,3
+EOA-0144,2026-09-17,2026-09-18,Sep,Midlands,Billing Query,Smart Meter,Account Transfer,Yes,High,Resolved,1.0,2,Yes,2
+EOA-0145,2026-11-06,2026-11-09,Nov,North,Billing Query,Prepayment,Estimated Read,Yes,Low,Resolved,3.0,7,Yes,3
+EOA-0146,2026-11-27,2026-11-30,Nov,South,Home Move,Smart Meter,Final Bill Delay,No,Low,Resolved,3.0,7,Yes,3
+EOA-0147,2026-07-29,2026-08-04,Jul,Scotland,Payment Support,Smart Meter,Tariff Query,No,Low,Resolved,6.0,7,Yes,1
+EOA-0148,2026-05-10,,May,Wales,Payment Support,Prepayment,Tariff Query,No,High,Open,,2,No,2
+EOA-0149,2026-03-14,2026-03-21,Mar,Wales,Account Update,Smart Meter,Final Bill Delay,No,Medium,Resolved,7.0,5,No,3
+EOA-0150,2026-11-26,,Nov,Scotland,Payment Support,Prepayment,Tariff Query,No,Medium,Open,,5,No,1
+EOA-0151,2026-07-05,2026-07-07,Jul,Midlands,Home Move,Standard,Final Bill Delay,No,High,Resolved,2.0,2,Yes,4
+EOA-0152,2026-06-01,,Jun,Wales,Payment Support,Standard,Estimated Read,Yes,Medium,Open,,5,No,6
+EOA-0153,2026-06-22,2026-06-28,Jun,Midlands,Account Update,Prepayment,Account Transfer,No,Medium,Resolved,6.0,5,No,3
+EOA-0154,2026-08-13,,Aug,Midlands,Home Move,Prepayment,Final Bill Delay,No,Medium,Escalated,,5,No,2
+EOA-0155,2026-05-03,,May,Wales,Billing Query,Smart Meter,Tariff Query,No,Medium,Open,,5,No,1
+EOA-0156,2026-08-25,2026-08-30,Aug,South,Payment Support,Standard,Tariff Query,No,Medium,Resolved,5.0,5,Yes,2
+EOA-0157,2026-11-25,2026-11-28,Nov,Midlands,Billing Query,Smart Meter,Final Bill Delay,No,High,Resolved,3.0,2,No,2
+EOA-0158,2026-08-19,,Aug,South,Account Update,Standard,Estimated Read,Yes,Low,Escalated,,7,No,2
+EOA-0159,2026-08-01,,Aug,North,Home Move,Smart Meter,Account Transfer,No,Low,Escalated,,7,No,2
+EOA-0160,2026-02-20,2026-02-23,Feb,Midlands,Payment Support,Prepayment,Tariff Query,No,Medium,Resolved,3.0,5,Yes,3
+EOA-0161,2026-08-29,2026-09-04,Aug,Wales,Billing Query,Prepayment,Estimated Read,Yes,Low,Resolved,6.0,7,Yes,1
+EOA-0162,2026-08-05,2026-08-06,Aug,North,Home Move,Smart Meter,Final Bill Delay,No,Low,Resolved,1.0,7,Yes,3
+EOA-0163,2026-11-02,2026-11-06,Nov,Wales,Meter Reading,Smart Meter,Account Transfer,No,Medium,Resolved,4.0,5,Yes,1
+EOA-0164,2026-04-06,2026-04-07,Apr,Wales,Meter Reading,Prepayment,Estimated Read,Yes,High,Resolved,1.0,2,Yes,2
+EOA-0165,2026-01-11,,Jan,South,Billing Query,Standard,Account Transfer,No,Medium,Escalated,,5,No,3
+EOA-0166,2026-11-18,2026-11-23,Nov,Scotland,Home Move,Prepayment,Account Transfer,No,Medium,Resolved,5.0,5,Yes,1
+EOA-0167,2026-09-03,,Sep,South,Meter Reading,Standard,Tariff Query,No,Low,Open,,7,No,2
+EOA-0168,2026-01-23,2026-01-24,Jan,North,Payment Support,Prepayment,No Issue,No,Low,Resolved,1.0,7,Yes,2
+EOA-0169,2026-04-08,2026-04-12,Apr,Scotland,Billing Query,Prepayment,No Issue,No,Low,Resolved,4.0,7,Yes,3
+EOA-0170,2026-08-14,2026-08-15,Aug,North,Account Update,Prepayment,Final Bill Delay,No,High,Resolved,1.0,2,Yes,2
+EOA-0171,2026-08-06,2026-08-10,Aug,South,Home Move,Smart Meter,Account Transfer,No,Medium,Resolved,4.0,5,Yes,2
+EOA-0172,2026-11-05,2026-11-09,Nov,Wales,Payment Support,Smart Meter,Estimated Read,Yes,Low,Resolved,4.0,7,Yes,1
+EOA-0173,2026-05-21,2026-05-23,May,Midlands,Meter Reading,Standard,Tariff Query,No,Low,Resolved,2.0,7,Yes,2
+EOA-0174,2026-03-15,2026-03-20,Mar,Wales,Payment Support,Standard,Tariff Query,No,Low,Resolved,5.0,7,Yes,3
+EOA-0175,2026-11-06,2026-11-11,Nov,South,Home Move,Prepayment,Final Bill Delay,No,Low,Resolved,5.0,7,Yes,3
+EOA-0176,2026-05-23,2026-05-25,May,South,Billing Query,Smart Meter,Estimated Read,Yes,Medium,Resolved,2.0,5,Yes,3
+EOA-0177,2026-08-17,,Aug,Midlands,Home Move,Prepayment,Account Transfer,No,Medium,Escalated,,5,No,2
+EOA-0178,2026-08-16,,Aug,North,Account Update,Prepayment,Tariff Query,No,High,Escalated,,2,No,2
+EOA-0179,2026-10-05,2026-10-09,Oct,Midlands,Billing Query,Standard,Final Bill Delay,No,Low,Resolved,4.0,7,Yes,2
+EOA-0180,2026-04-13,2026-04-15,Apr,Wales,Payment Support,Standard,Estimated Read,Yes,Medium,Resolved,2.0,5,Yes,2
+EOA-0181,2026-11-10,2026-11-12,Nov,Scotland,Account Update,Prepayment,Estimated Read,Yes,Low,Resolved,2.0,7,Yes,2
+EOA-0182,2026-02-07,2026-02-10,Feb,Wales,Home Move,Prepayment,Final Bill Delay,No,Low,Resolved,3.0,7,Yes,2
+EOA-0183,2026-10-28,,Oct,Midlands,Home Move,Standard,No Issue,Yes,Low,Open,,7,No,2
+EOA-0184,2026-06-15,2026-06-20,Jun,Midlands,Account Update,Prepayment,Estimated Read,Yes,High,Resolved,5.0,2,No,2
+EOA-0185,2026-10-10,2026-10-15,Oct,Midlands,Billing Query,Prepayment,Account Transfer,No,Medium,Resolved,5.0,5,Yes,1
+EOA-0186,2026-11-16,2026-11-19,Nov,Wales,Payment Support,Smart Meter,Account Transfer,No,Medium,Resolved,3.0,5,Yes,2
+EOA-0187,2026-11-30,2026-12-04,Nov,South,Home Move,Smart Meter,Account Transfer,No,Medium,Resolved,4.0,5,Yes,1
+EOA-0188,2026-05-06,2026-05-09,May,Midlands,Payment Support,Smart Meter,Tariff Query,Yes,Low,Resolved,3.0,7,Yes,1
+EOA-0189,2026-11-07,,Nov,Scotland,Home Move,Standard,No Issue,No,Low,Escalated,,7,No,2
+EOA-0190,2026-07-09,2026-07-12,Jul,North,Billing Query,Smart Meter,Estimated Read,Yes,Low,Resolved,3.0,7,Yes,2
+EOA-0191,2026-07-16,,Jul,Midlands,Account Update,Standard,Final Bill Delay,No,High,Open,,2,No,4
+EOA-0192,2026-09-13,2026-09-16,Sep,Midlands,Account Update,Standard,Account Transfer,No,High,Resolved,3.0,2,No,1
+EOA-0193,2026-10-26,,Oct,Scotland,Billing Query,Smart Meter,Estimated Read,Yes,Medium,Open,,5,No,3
+EOA-0194,2026-10-02,2026-10-05,Oct,North,Home Move,Smart Meter,Estimated Read,Yes,Low,Resolved,3.0,7,Yes,3
+EOA-0195,2026-01-27,2026-01-28,Jan,South,Meter Reading,Prepayment,Estimated Read,Yes,Medium,Resolved,1.0,5,Yes,2
+EOA-0196,2026-11-09,,Nov,Midlands,Home Move,Prepayment,No Issue,No,Low,Open,,7,No,3
+EOA-0197,2026-09-18,2026-09-21,Sep,Midlands,Billing Query,Prepayment,Estimated Read,Yes,Low,Resolved,3.0,7,Yes,3
+EOA-0198,2026-09-21,2026-09-23,Sep,Wales,Home Move,Prepayment,No Issue,No,Low,Resolved,2.0,7,Yes,2
+EOA-0199,2026-09-30,2026-10-02,Sep,South,Billing Query,Prepayment,Account Transfer,No,Medium,Resolved,2.0,5,Yes,2
+EOA-0200,2026-11-19,,Nov,Wales,Home Move,Standard,Account Transfer,No,High,Open,,2,No,2
+EOA-0201,2026-01-27,2026-02-01,Jan,Midlands,Meter Reading,Standard,Estimated Read,Yes,Medium,Resolved,5.0,5,Yes,2
+EOA-0202,2026-10-21,2026-10-27,Oct,Scotland,Account Update,Prepayment,Estimated Read,Yes,Low,Resolved,6.0,7,Yes,3
+EOA-0203,2026-11-10,2026-11-15,Nov,Scotland,Account Update,Prepayment,No Issue,No,Medium,Resolved,5.0,5,Yes,2
+EOA-0204,2026-07-12,2026-07-14,Jul,South,Billing Query,Prepayment,Estimated Read,Yes,High,Resolved,2.0,2,Yes,4
+EOA-0205,2026-09-05,2026-09-11,Sep,Midlands,Home Move,Prepayment,Final Bill Delay,No,Medium,Resolved,6.0,5,No,2
+EOA-0206,2026-09-08,,Sep,Scotland,Billing Query,Smart Meter,Final Bill Delay,No,High,Open,,2,No,3
+EOA-0207,2026-06-26,2026-07-03,Jun,South,Account Update,Prepayment,Tariff Query,No,Low,Resolved,7.0,7,Yes,1
+EOA-0208,2026-09-03,2026-09-09,Sep,Midlands,Home Move,Standard,Tariff Query,No,Low,Resolved,6.0,7,Yes,2
+EOA-0209,2026-01-26,2026-02-02,Jan,Midlands,Meter Reading,Standard,Account Transfer,No,Medium,Resolved,7.0,5,No,1
+EOA-0210,2026-10-09,,Oct,Scotland,Account Update,Smart Meter,Estimated Read,Yes,Medium,Open,,5,No,2
+EOA-0211,2026-11-30,2026-12-05,Nov,Wales,Home Move,Prepayment,No Issue,No,Low,Resolved,5.0,7,Yes,1
+EOA-0212,2026-01-20,2026-01-31,Jan,Scotland,Account Update,Smart Meter,Estimated Read,Yes,High,Resolved,11.0,2,No,1
+EOA-0213,2026-04-06,,Apr,South,Account Update,Smart Meter,No Issue,Yes,High,Open,,2,No,1
+EOA-0214,2026-08-21,,Aug,Scotland,Account Update,Smart Meter,Account Transfer,No,Medium,Escalated,,5,No,1
+EOA-0215,2026-04-09,2026-04-13,Apr,South,Payment Support,Prepayment,Final Bill Delay,No,Medium,Resolved,4.0,5,Yes,2
+EOA-0216,2026-04-09,,Apr,Midlands,Home Move,Standard,No Issue,No,High,Open,,2,No,2
+EOA-0217,2026-09-02,2026-09-08,Sep,Wales,Billing Query,Standard,Final Bill Delay,No,Low,Resolved,6.0,7,Yes,3
+EOA-0218,2026-05-14,2026-05-18,May,South,Meter Reading,Prepayment,Tariff Query,No,Low,Resolved,4.0,7,Yes,1
+EOA-0219,2026-03-02,2026-03-08,Mar,Wales,Meter Reading,Smart Meter,No Issue,No,Low,Resolved,6.0,7,Yes,1
+EOA-0220,2026-08-01,,Aug,Midlands,Payment Support,Prepayment,No Issue,No,Medium,Open,,5,No,1
+EOA-0221,2026-11-02,2026-11-09,Nov,North,Account Update,Prepayment,Estimated Read,Yes,Low,Resolved,7.0,7,Yes,3
+EOA-0222,2026-09-16,,Sep,Scotland,Home Move,Standard,Account Transfer,No,Low,Open,,7,No,1
+EOA-0223,2026-09-19,2026-09-20,Sep,South,Billing Query,Prepayment,Estimated Read,Yes,Low,Resolved,1.0,7,Yes,1
+EOA-0224,2026-01-12,2026-01-15,Jan,North,Billing Query,Standard,Tariff Query,Yes,Medium,Resolved,3.0,5,Yes,1
+EOA-0225,2026-08-30,,Aug,Scotland,Home Move,Smart Meter,Final Bill Delay,No,Medium,Open,,5,No,3
+EOA-0226,2026-07-15,2026-07-24,Jul,South,Billing Query,Standard,No Issue,No,Low,Resolved,9.0,7,No,1
+EOA-0227,2026-04-02,,Apr,Scotland,Account Update,Prepayment,Final Bill Delay,No,Low,Escalated,,7,No,2
+EOA-0228,2026-10-06,2026-10-07,Oct,North,Billing Query,Standard,Final Bill Delay,No,Low,Resolved,1.0,7,Yes,3
+EOA-0229,2026-08-03,2026-08-12,Aug,North,Meter Reading,Standard,No Issue,Yes,High,Resolved,9.0,2,No,1
+EOA-0230,2026-01-23,,Jan,North,Billing Query,Standard,Estimated Read,Yes,Low,Open,,7,No,2
+EOA-0231,2026-09-15,2026-09-16,Sep,South,Account Update,Standard,Estimated Read,Yes,High,Resolved,1.0,2,Yes,2
+EOA-0232,2026-06-04,2026-06-08,Jun,Midlands,Account Update,Prepayment,No Issue,No,Medium,Resolved,4.0,5,Yes,2
+EOA-0233,2026-08-07,2026-08-09,Aug,Scotland,Meter Reading,Smart Meter,Estimated Read,Yes,Low,Resolved,2.0,7,Yes,3
+EOA-0234,2026-03-18,2026-03-23,Mar,Midlands,Billing Query,Smart Meter,Estimated Read,Yes,Medium,Resolved,5.0,5,Yes,4
+EOA-0235,2026-01-30,2026-02-03,Jan,Scotland,Meter Reading,Smart Meter,No Issue,No,Medium,Resolved,4.0,5,Yes,2
+EOA-0236,2026-02-17,2026-02-21,Feb,Wales,Meter Reading,Prepayment,Tariff Query,Yes,Low,Resolved,4.0,7,Yes,1
+EOA-0237,2026-10-14,2026-10-20,Oct,Midlands,Home Move,Prepayment,Estimated Read,Yes,High,Resolved,6.0,2,No,2
+EOA-0238,2026-03-02,2026-03-06,Mar,South,Payment Support,Smart Meter,Tariff Query,No,High,Resolved,4.0,2,No,1
+EOA-0239,2026-07-14,2026-07-20,Jul,Scotland,Billing Query,Smart Meter,Tariff Query,No,Low,Resolved,6.0,7,Yes,1
+EOA-0240,2026-04-15,2026-04-20,Apr,Wales,Billing Query,Prepayment,Final Bill Delay,No,Medium,Resolved,5.0,5,Yes,3
+EOA-0241,2026-08-02,2026-08-06,Aug,South,Billing Query,Smart Meter,Estimated Read,Yes,Low,Resolved,4.0,7,Yes,3
+EOA-0242,2026-09-08,2026-09-13,Sep,Scotland,Account Update,Standard,Tariff Query,No,Medium,Resolved,5.0,5,Yes,1
+EOA-0243,2026-10-05,,Oct,North,Account Update,Smart Meter,No Issue,Yes,Medium,Open,,5,No,1
+EOA-0244,2026-03-12,2026-03-16,Mar,Wales,Payment Support,Prepayment,Estimated Read,Yes,Medium,Resolved,4.0,5,Yes,1
+EOA-0245,2026-11-12,2026-11-16,Nov,Wales,Account Update,Smart Meter,Tariff Query,No,Low,Resolved,4.0,7,Yes,3
+EOA-0246,2026-01-09,,Jan,North,Billing Query,Prepayment,Tariff Query,No,Low,Escalated,,7,No,1
+EOA-0247,2026-03-18,2026-03-23,Mar,Scotland,Billing Query,Prepayment,Account Transfer,No,Low,Resolved,5.0,7,Yes,1
+EOA-0248,2026-05-05,,May,North,Account Update,Standard,Estimated Read,Yes,Medium,Open,,5,No,1
+EOA-0249,2026-07-27,2026-07-28,Jul,South,Billing Query,Prepayment,Account Transfer,No,Low,Resolved,1.0,7,Yes,1
+EOA-0250,2026-02-18,,Feb,Wales,Account Update,Smart Meter,No Issue,No,Low,Open,,7,No,1
+EOA-0251,2026-05-19,,May,South,Home Move,Standard,Estimated Read,Yes,High,Open,,2,No,2
+EOA-0252,2026-04-17,2026-04-21,Apr,Scotland,Meter Reading,Prepayment,Tariff Query,Yes,Medium,Resolved,4.0,5,Yes,2
+EOA-0253,2026-10-04,,Oct,Wales,Billing Query,Prepayment,Tariff Query,No,Low,Escalated,,7,No,2
+EOA-0254,2026-06-27,2026-07-02,Jun,South,Home Move,Standard,Final Bill Delay,No,Medium,Resolved,5.0,5,Yes,1
+EOA-0255,2026-11-21,2026-11-28,Nov,Scotland,Billing Query,Standard,No Issue,No,Medium,Resolved,7.0,5,No,1
+EOA-0256,2026-11-13,2026-11-14,Nov,Scotland,Billing Query,Smart Meter,Final Bill Delay,No,Low,Resolved,1.0,7,Yes,3
+EOA-0257,2026-07-04,2026-07-08,Jul,Midlands,Home Move,Smart Meter,Estimated Read,Yes,Low,Resolved,4.0,7,Yes,3
+EOA-0258,2026-08-18,2026-08-19,Aug,Scotland,Meter Reading,Standard,Account Transfer,No,Low,Resolved,1.0,7,Yes,1
+EOA-0259,2026-05-30,2026-06-05,May,Scotland,Billing Query,Standard,Tariff Query,No,Medium,Resolved,6.0,5,No,1
+EOA-0260,2026-03-13,2026-03-17,Mar,South,Billing Query,Smart Meter,Final Bill Delay,No,Low,Resolved,4.0,7,Yes,3
+EOA-0261,2026-05-07,2026-05-11,May,Wales,Payment Support,Smart Meter,Account Transfer,No,Medium,Resolved,4.0,5,Yes,1
+EOA-0262,2026-06-18,2026-06-21,Jun,Midlands,Billing Query,Smart Meter,Final Bill Delay,No,Medium,Resolved,3.0,5,Yes,2
+EOA-0263,2026-06-10,2026-06-11,Jun,South,Home Move,Smart Meter,Final Bill Delay,No,Low,Resolved,1.0,7,Yes,1
+EOA-0264,2026-05-24,2026-05-26,May,Wales,Payment Support,Standard,Final Bill Delay,No,Low,Resolved,2.0,7,Yes,2
+EOA-0265,2026-08-25,,Aug,Scotland,Account Update,Prepayment,Estimated Read,Yes,Medium,Open,,5,No,4
+EOA-0266,2026-09-13,2026-09-19,Sep,Wales,Home Move,Smart Meter,Final Bill Delay,No,Low,Resolved,6.0,7,Yes,2
+EOA-0267,2026-10-26,2026-11-01,Oct,Wales,Billing Query,Prepayment,Account Transfer,No,High,Resolved,6.0,2,No,2
+EOA-0268,2026-11-23,2026-11-25,Nov,Wales,Account Update,Prepayment,Estimated Read,Yes,Low,Resolved,2.0,7,Yes,3
+EOA-0269,2026-11-28,2026-12-05,Nov,Wales,Billing Query,Prepayment,Tariff Query,Yes,High,Resolved,7.0,2,No,1
+EOA-0270,2026-10-25,2026-11-01,Oct,Midlands,Meter Reading,Smart Meter,Estimated Read,Yes,Low,Resolved,7.0,7,Yes,2
+EOA-0271,2026-01-13,2026-01-14,Jan,South,Billing Query,Smart Meter,Final Bill Delay,No,High,Resolved,1.0,2,Yes,2
+EOA-0272,2026-04-16,2026-04-18,Apr,North,Meter Reading,Standard,Final Bill Delay,No,Low,Resolved,2.0,7,Yes,3
+EOA-0273,2026-06-25,,Jun,Midlands,Meter Reading,Prepayment,Tariff Query,No,Low,Escalated,,7,No,1
+EOA-0274,2026-03-23,,Mar,Scotland,Billing Query,Standard,Final Bill Delay,No,Medium,Open,,5,No,3
+EOA-0275,2026-11-11,2026-11-19,Nov,North,Account Update,Prepayment,Final Bill Delay,No,Low,Resolved,8.0,7,No,2
+EOA-0276,2026-02-22,2026-03-02,Feb,South,Payment Support,Prepayment,Account Transfer,No,Low,Resolved,8.0,7,No,1
+EOA-0277,2026-07-18,,Jul,South,Meter Reading,Prepayment,Account Transfer,No,Low,Open,,7,No,1
+EOA-0278,2026-10-30,2026-11-05,Oct,Wales,Home Move,Smart Meter,Estimated Read,Yes,Low,Resolved,6.0,7,Yes,4
+EOA-0279,2026-08-03,2026-08-04,Aug,Midlands,Meter Reading,Prepayment,Account Transfer,No,Low,Resolved,1.0,7,Yes,1
+EOA-0280,2026-03-27,2026-04-02,Mar,North,Billing Query,Smart Meter,Estimated Read,Yes,Low,Resolved,6.0,7,Yes,3
+EOA-0281,2026-03-11,2026-03-13,Mar,Scotland,Home Move,Smart Meter,Final Bill Delay,No,Medium,Resolved,2.0,5,Yes,3
+EOA-0282,2026-03-27,2026-03-31,Mar,Midlands,Home Move,Smart Meter,Estimated Read,Yes,Medium,Resolved,4.0,5,Yes,3
+EOA-0283,2026-10-17,2026-10-24,Oct,South,Payment Support,Prepayment,Tariff Query,No,Medium,Resolved,7.0,5,No,2
+EOA-0284,2026-01-22,2026-01-26,Jan,North,Payment Support,Smart Meter,Final Bill Delay,No,Low,Resolved,4.0,7,Yes,1
+EOA-0285,2026-05-15,,May,Wales,Billing Query,Prepayment,Tariff Query,No,Low,Escalated,,7,No,1
+EOA-0286,2026-06-29,2026-07-08,Jun,Wales,Account Update,Smart Meter,Account Transfer,No,Low,Resolved,9.0,7,No,2
+EOA-0287,2026-09-30,2026-10-01,Sep,North,Billing Query,Standard,Account Transfer,No,Low,Resolved,1.0,7,Yes,1
+EOA-0288,2026-07-30,2026-08-08,Jul,Midlands,Account Update,Prepayment,No Issue,No,High,Resolved,9.0,2,No,1
+EOA-0289,2026-07-21,2026-07-29,Jul,North,Billing Query,Smart Meter,Account Transfer,No,Low,Resolved,8.0,7,No,1
+EOA-0290,2026-09-21,2026-09-22,Sep,North,Payment Support,Prepayment,Tariff Query,No,High,Resolved,1.0,2,Yes,1
+EOA-0291,2026-08-23,,Aug,Scotland,Meter Reading,Standard,Tariff Query,No,High,Open,,2,No,1
+EOA-0292,2026-09-11,2026-09-13,Sep,North,Billing Query,Standard,Tariff Query,No,Low,Resolved,2.0,7,Yes,1
+EOA-0293,2026-02-20,,Feb,Scotland,Meter Reading,Standard,Tariff Query,No,Low,Escalated,,7,No,1
+EOA-0294,2026-03-09,,Mar,South,Account Update,Smart Meter,Final Bill Delay,No,High,Open,,2,No,3
+EOA-0295,2026-02-12,2026-02-15,Feb,North,Billing Query,Prepayment,No Issue,No,Low,Resolved,3.0,7,Yes,3
+EOA-0296,2026-02-18,2026-02-22,Feb,North,Home Move,Smart Meter,Account Transfer,No,Low,Resolved,4.0,7,Yes,1
+EOA-0297,2026-03-09,,Mar,South,Billing Query,Standard,Estimated Read,Yes,Low,Open,,7,No,3
+EOA-0298,2026-07-15,,Jul,Wales,Payment Support,Prepayment,Tariff Query,No,Low,Escalated,,7,No,2
+EOA-0299,2026-01-05,2026-01-09,Jan,Wales,Meter Reading,Prepayment,Estimated Read,Yes,Low,Resolved,4.0,7,Yes,1
+EOA-0300,2026-08-15,2026-08-17,Aug,Scotland,Payment Support,Smart Meter,Estimated Read,Yes,Low,Resolved,2.0,7,Yes,2
+EOA-0301,2026-03-13,2026-03-17,Mar,North,Billing Query,Prepayment,Tariff Query,No,Low,Resolved,4.0,7,Yes,1
+EOA-0302,2026-06-04,2026-06-06,Jun,Midlands,Home Move,Smart Meter,Account Transfer,No,Low,Resolved,2.0,7,Yes,1
+EOA-0303,2026-07-17,2026-07-28,Jul,Midlands,Home Move,Smart Meter,Account Transfer,No,Medium,Resolved,11.0,5,No,1
+EOA-0304,2026-10-19,2026-10-24,Oct,North,Billing Query,Smart Meter,Account Transfer,No,Low,Resolved,5.0,7,Yes,1
+EOA-0305,2026-04-21,2026-04-23,Apr,Scotland,Home Move,Smart Meter,Estimated Read,Yes,Medium,Resolved,2.0,5,Yes,2
+EOA-0306,2026-07-25,2026-07-28,Jul,Midlands,Home Move,Prepayment,Account Transfer,No,Medium,Resolved,3.0,5,Yes,2
+EOA-0307,2026-06-17,2026-06-25,Jun,Midlands,Billing Query,Standard,Account Transfer,No,Medium,Resolved,8.0,5,No,2
+EOA-0308,2026-05-06,2026-05-09,May,North,Home Move,Standard,Final Bill Delay,No,Medium,Resolved,3.0,5,Yes,4
+EOA-0309,2026-03-12,2026-03-17,Mar,Midlands,Payment Support,Smart Meter,Estimated Read,Yes,High,Resolved,5.0,2,No,1
+EOA-0310,2026-03-06,2026-03-12,Mar,Wales,Payment Support,Standard,No Issue,No,Medium,Resolved,6.0,5,No,1
+EOA-0311,2026-05-15,2026-05-17,May,South,Payment Support,Standard,Account Transfer,No,Low,Resolved,2.0,7,Yes,2
+EOA-0312,2026-05-11,2026-05-15,May,North,Payment Support,Standard,No Issue,No,Medium,Resolved,4.0,5,Yes,1
+EOA-0313,2026-01-24,,Jan,Scotland,Billing Query,Standard,Final Bill Delay,No,Low,Escalated,,7,No,1
+EOA-0314,2026-06-14,,Jun,North,Billing Query,Prepayment,No Issue,No,Low,Open,,7,No,1
+EOA-0315,2026-01-27,,Jan,South,Home Move,Smart Meter,Tariff Query,Yes,High,Escalated,,2,No,1
+EOA-0316,2026-02-14,2026-02-19,Feb,Scotland,Meter Reading,Smart Meter,Estimated Read,Yes,Low,Resolved,5.0,7,Yes,2
+EOA-0317,2026-10-30,2026-11-06,Oct,Scotland,Account Update,Standard,No Issue,No,Medium,Resolved,7.0,5,No,1
+EOA-0318,2026-04-30,2026-05-03,Apr,South,Meter Reading,Standard,Account Transfer,No,Medium,Resolved,3.0,5,Yes,1
+EOA-0319,2026-04-16,2026-04-18,Apr,North,Meter Reading,Standard,Estimated Read,Yes,Medium,Resolved,2.0,5,Yes,4
+EOA-0320,2026-04-29,2026-05-03,Apr,Midlands,Account Update,Prepayment,Account Transfer,No,Medium,Resolved,4.0,5,Yes,2
+EOA-0321,2026-07-21,,Jul,South,Home Move,Smart Meter,Account Transfer,No,Low,Escalated,,7,No,2
+EOA-0322,2026-07-21,2026-07-27,Jul,Wales,Payment Support,Standard,Tariff Query,No,Low,Resolved,6.0,7,Yes,2
+EOA-0323,2026-03-21,2026-03-23,Mar,Scotland,Home Move,Smart Meter,Final Bill Delay,No,Low,Resolved,2.0,7,Yes,4
+EOA-0324,2026-03-03,2026-03-06,Mar,Midlands,Home Move,Standard,Tariff Query,No,Low,Resolved,3.0,7,Yes,1
+EOA-0325,2026-05-08,2026-05-13,May,Scotland,Account Update,Prepayment,Final Bill Delay,No,Low,Resolved,5.0,7,Yes,2
+EOA-0326,2026-10-09,2026-10-18,Oct,Midlands,Billing Query,Standard,Account Transfer,No,Medium,Resolved,9.0,5,No,1
+EOA-0327,2026-07-25,2026-07-29,Jul,North,Billing Query,Standard,Account Transfer,Yes,Medium,Resolved,4.0,5,Yes,3
+EOA-0328,2026-11-27,,Nov,Scotland,Billing Query,Standard,Estimated Read,Yes,High,Open,,2,No,2
+EOA-0329,2026-03-28,2026-04-02,Mar,Midlands,Account Update,Smart Meter,Final Bill Delay,No,Medium,Resolved,5.0,5,Yes,2
+EOA-0330,2026-05-24,2026-05-29,May,Wales,Billing Query,Smart Meter,Estimated Read,Yes,Medium,Resolved,5.0,5,Yes,2
+EOA-0331,2026-02-01,2026-02-03,Feb,Wales,Home Move,Standard,Final Bill Delay,No,Low,Resolved,2.0,7,Yes,2
+EOA-0332,2026-07-15,2026-07-27,Jul,Midlands,Payment Support,Standard,Final Bill Delay,No,Medium,Resolved,12.0,5,No,1
+EOA-0333,2026-06-13,2026-06-17,Jun,South,Meter Reading,Prepayment,Estimated Read,Yes,Medium,Resolved,4.0,5,Yes,3
+EOA-0334,2026-04-30,2026-05-02,Apr,North,Account Update,Standard,Estimated Read,Yes,Medium,Resolved,2.0,5,Yes,3
+EOA-0335,2026-10-22,,Oct,Midlands,Payment Support,Standard,Tariff Query,No,Low,Open,,7,No,1
+EOA-0336,2026-10-31,2026-11-04,Oct,Midlands,Billing Query,Prepayment,Tariff Query,No,Low,Resolved,4.0,7,Yes,1
+EOA-0337,2026-04-07,2026-04-12,Apr,Wales,Payment Support,Standard,Tariff Query,Yes,High,Resolved,5.0,2,No,2
+EOA-0338,2026-01-11,2026-01-18,Jan,South,Meter Reading,Standard,Estimated Read,Yes,High,Resolved,7.0,2,No,3
+EOA-0339,2026-01-12,2026-01-14,Jan,Scotland,Home Move,Prepayment,Tariff Query,Yes,Low,Resolved,2.0,7,Yes,1
+EOA-0340,2026-02-21,2026-02-22,Feb,South,Billing Query,Standard,Final Bill Delay,No,High,Resolved,1.0,2,Yes,3
+EOA-0341,2026-10-15,2026-10-18,Oct,South,Meter Reading,Standard,No Issue,No,Medium,Resolved,3.0,5,Yes,1
+EOA-0342,2026-04-01,2026-04-12,Apr,Wales,Payment Support,Smart Meter,No Issue,Yes,High,Resolved,11.0,2,No,1
+EOA-0343,2026-11-10,2026-11-14,Nov,Midlands,Billing Query,Prepayment,Account Transfer,No,High,Resolved,4.0,2,No,1
+EOA-0344,2026-02-15,2026-02-21,Feb,South,Payment Support,Smart Meter,Tariff Query,No,Medium,Resolved,6.0,5,No,1
+EOA-0345,2026-02-25,2026-03-03,Feb,Scotland,Payment Support,Smart Meter,Estimated Read,Yes,Low,Resolved,6.0,7,Yes,3
+EOA-0346,2026-10-07,2026-10-11,Oct,North,Billing Query,Smart Meter,Tariff Query,No,Medium,Resolved,4.0,5,Yes,1
+EOA-0347,2026-01-11,2026-01-13,Jan,North,Billing Query,Smart Meter,No Issue,No,Low,Resolved,2.0,7,Yes,2
+EOA-0348,2026-11-01,2026-11-03,Nov,North,Account Update,Standard,No Issue,No,Medium,Resolved,2.0,5,Yes,1
+EOA-0349,2026-06-19,2026-06-23,Jun,South,Home Move,Smart Meter,Estimated Read,Yes,Medium,Resolved,4.0,5,Yes,2
+EOA-0350,2026-05-02,2026-05-06,May,Wales,Home Move,Smart Meter,Final Bill Delay,No,Medium,Resolved,4.0,5,Yes,2
+EOA-0351,2026-04-13,,Apr,Scotland,Home Move,Smart Meter,Estimated Read,Yes,Medium,Escalated,,5,No,2
+EOA-0352,2026-09-08,2026-09-12,Sep,North,Account Update,Smart Meter,Final Bill Delay,No,Medium,Resolved,4.0,5,Yes,2
+EOA-0353,2026-08-14,2026-08-19,Aug,North,Billing Query,Prepayment,Estimated Read,Yes,Low,Resolved,5.0,7,Yes,2
+EOA-0354,2026-06-26,2026-06-27,Jun,Wales,Payment Support,Prepayment,Final Bill Delay,Yes,Medium,Resolved,1.0,5,Yes,1
+EOA-0355,2026-09-01,2026-09-07,Sep,Wales,Meter Reading,Prepayment,Estimated Read,Yes,Low,Resolved,6.0,7,Yes,2
+EOA-0356,2026-10-20,2026-10-24,Oct,Midlands,Meter Reading,Standard,Account Transfer,No,Low,Resolved,4.0,7,Yes,4
+EOA-0357,2026-01-22,,Jan,Wales,Billing Query,Smart Meter,No Issue,No,Low,Escalated,,7,No,1
+EOA-0358,2026-06-13,2026-06-16,Jun,Scotland,Account Update,Standard,No Issue,No,Low,Resolved,3.0,7,Yes,2
+EOA-0359,2026-11-16,2026-11-17,Nov,North,Meter Reading,Standard,Tariff Query,No,Low,Resolved,1.0,7,Yes,1
+EOA-0360,2026-10-16,,Oct,Wales,Payment Support,Prepayment,Tariff Query,No,High,Open,,2,No,1
+EOA-0361,2026-08-31,2026-09-08,Aug,South,Home Move,Prepayment,Final Bill Delay,No,Low,Resolved,8.0,7,No,4
+EOA-0362,2026-05-02,2026-05-08,May,Scotland,Home Move,Prepayment,Account Transfer,No,Low,Resolved,6.0,7,Yes,2
+EOA-0363,2026-02-20,2026-02-22,Feb,Scotland,Account Update,Prepayment,Estimated Read,Yes,Low,Resolved,2.0,7,Yes,2
+EOA-0364,2026-11-27,2026-11-29,Nov,North,Home Move,Prepayment,Final Bill Delay,No,High,Resolved,2.0,2,Yes,1
+EOA-0365,2026-03-23,,Mar,Wales,Home Move,Standard,Tariff Query,No,Low,Open,,7,No,1
+EOA-0366,2026-03-30,2026-03-31,Mar,South,Home Move,Smart Meter,Tariff Query,No,Medium,Resolved,1.0,5,Yes,2
+EOA-0367,2026-08-26,2026-08-28,Aug,Scotland,Billing Query,Prepayment,Account Transfer,No,Low,Resolved,2.0,7,Yes,2
+EOA-0368,2026-10-10,2026-10-14,Oct,Scotland,Billing Query,Standard,Estimated Read,Yes,High,Resolved,4.0,2,No,2
+EOA-0369,2026-03-25,2026-03-30,Mar,Wales,Payment Support,Standard,Tariff Query,No,Low,Resolved,5.0,7,Yes,2
+EOA-0370,2026-01-05,,Jan,South,Billing Query,Prepayment,Estimated Read,Yes,Low,Open,,7,No,3
+EOA-0371,2026-11-26,2026-12-04,Nov,Wales,Billing Query,Smart Meter,No Issue,No,High,Resolved,8.0,2,No,1
+EOA-0372,2026-10-27,,Oct,Wales,Home Move,Prepayment,Account Transfer,No,Medium,Open,,5,No,2
+EOA-0373,2026-05-25,,May,South,Billing Query,Prepayment,Estimated Read,Yes,Low,Escalated,,7,No,1
+EOA-0374,2026-11-30,,Nov,Wales,Billing Query,Smart Meter,Estimated Read,Yes,Medium,Open,,5,No,1
+EOA-0375,2026-06-13,,Jun,North,Meter Reading,Prepayment,Tariff Query,No,Medium,Escalated,,5,No,1
+EOA-0376,2026-10-20,2026-10-25,Oct,South,Payment Support,Prepayment,Final Bill Delay,No,Medium,Resolved,5.0,5,Yes,1
+EOA-0377,2026-06-03,2026-06-08,Jun,Wales,Payment Support,Standard,No Issue,No,High,Resolved,5.0,2,No,2
+EOA-0378,2026-06-21,,Jun,Scotland,Meter Reading,Smart Meter,Estimated Read,Yes,Low,Open,,7,No,3
+EOA-0379,2026-07-10,2026-07-16,Jul,North,Billing Query,Smart Meter,Final Bill Delay,No,High,Resolved,6.0,2,No,1
+EOA-0380,2026-04-10,2026-04-19,Apr,Midlands,Billing Query,Smart Meter,No Issue,No,Low,Resolved,9.0,7,No,2
+EOA-0381,2026-07-29,2026-08-03,Jul,South,Account Update,Prepayment,No Issue,No,High,Resolved,5.0,2,No,1
+EOA-0382,2026-04-01,2026-04-06,Apr,Midlands,Billing Query,Smart Meter,Estimated Read,Yes,Medium,Resolved,5.0,5,Yes,1
+EOA-0383,2026-02-15,2026-02-19,Feb,South,Home Move,Standard,Final Bill Delay,No,Low,Resolved,4.0,7,Yes,2
+EOA-0384,2026-06-14,2026-06-18,Jun,South,Payment Support,Standard,Account Transfer,No,Low,Resolved,4.0,7,Yes,1
+EOA-0385,2026-02-22,,Feb,Wales,Billing Query,Prepayment,Account Transfer,No,Low,Open,,7,No,1
+EOA-0386,2026-06-22,,Jun,Midlands,Billing Query,Standard,Tariff Query,No,Low,Escalated,,7,No,3
+EOA-0387,2026-07-26,2026-08-02,Jul,North,Home Move,Smart Meter,Estimated Read,Yes,High,Resolved,7.0,2,No,2
+EOA-0388,2026-11-30,,Nov,North,Payment Support,Prepayment,Final Bill Delay,No,Medium,Open,,5,No,2
+EOA-0389,2026-01-11,2026-01-15,Jan,Midlands,Home Move,Prepayment,Estimated Read,Yes,Low,Resolved,4.0,7,Yes,2
+EOA-0390,2026-11-19,2026-11-27,Nov,North,Home Move,Prepayment,Final Bill Delay,No,Low,Resolved,8.0,7,No,2
+EOA-0391,2026-11-13,2026-11-15,Nov,Wales,Home Move,Standard,Estimated Read,Yes,Low,Resolved,2.0,7,Yes,3
+EOA-0392,2026-07-03,2026-07-09,Jul,North,Payment Support,Standard,Final Bill Delay,No,Low,Resolved,6.0,7,Yes,3
+EOA-0393,2026-02-15,2026-02-18,Feb,North,Account Update,Smart Meter,Tariff Query,No,Medium,Resolved,3.0,5,Yes,1
+EOA-0394,2026-11-26,2026-11-30,Nov,South,Billing Query,Smart Meter,No Issue,No,Low,Resolved,4.0,7,Yes,1
+EOA-0395,2026-06-10,,Jun,North,Billing Query,Standard,Estimated Read,Yes,High,Open,,2,No,3
+EOA-0396,2026-11-28,2026-12-03,Nov,Midlands,Home Move,Standard,Final Bill Delay,No,Low,Resolved,5.0,7,Yes,2
+EOA-0397,2026-07-25,2026-07-27,Jul,Midlands,Billing Query,Standard,Final Bill Delay,No,Medium,Resolved,2.0,5,Yes,2
+EOA-0398,2026-03-09,2026-03-11,Mar,Wales,Meter Reading,Prepayment,Estimated Read,Yes,High,Resolved,2.0,2,Yes,3
+EOA-0399,2026-08-13,2026-08-15,Aug,Midlands,Home Move,Smart Meter,Final Bill Delay,No,Low,Resolved,2.0,7,Yes,1
+EOA-0400,2026-09-07,2026-09-10,Sep,Wales,Home Move,Prepayment,Final Bill Delay,No,Low,Resolved,3.0,7,Yes,4
+EOA-0401,2026-10-17,2026-10-20,Oct,Midlands,Billing Query,Smart Meter,No Issue,No,High,Resolved,3.0,2,No,1
+EOA-0402,2026-06-27,,Jun,Midlands,Meter Reading,Prepayment,Tariff Query,No,Low,Open,,7,No,1
+EOA-0403,2026-08-29,2026-09-02,Aug,Midlands,Payment Support,Prepayment,No Issue,No,Low,Resolved,4.0,7,Yes,2
+EOA-0404,2026-11-26,2026-11-30,Nov,South,Billing Query,Standard,Tariff Query,No,Low,Resolved,4.0,7,Yes,2
+EOA-0405,2026-09-12,2026-09-18,Sep,Wales,Payment Support,Prepayment,Estimated Read,Yes,Low,Resolved,6.0,7,Yes,1
+EOA-0406,2026-11-23,2026-11-26,Nov,Midlands,Billing Query,Smart Meter,Account Transfer,No,Low,Resolved,3.0,7,Yes,1
+EOA-0407,2026-06-19,2026-06-24,Jun,Midlands,Meter Reading,Standard,Account Transfer,No,Medium,Resolved,5.0,5,Yes,2
+EOA-0408,2026-06-24,2026-07-01,Jun,Scotland,Billing Query,Standard,Account Transfer,No,Medium,Resolved,7.0,5,No,3
+EOA-0409,2026-07-29,,Jul,Scotland,Home Move,Standard,Account Transfer,No,Low,Escalated,,7,No,2
+EOA-0410,2026-06-23,,Jun,Wales,Home Move,Prepayment,Final Bill Delay,No,High,Open,,2,No,2
+EOA-0411,2026-03-10,2026-03-12,Mar,Wales,Account Update,Standard,Estimated Read,Yes,Medium,Resolved,2.0,5,Yes,1
+EOA-0412,2026-10-24,2026-10-30,Oct,Scotland,Home Move,Prepayment,Tariff Query,No,Low,Resolved,6.0,7,Yes,1
+EOA-0413,2026-05-08,2026-05-17,May,Wales,Billing Query,Smart Meter,No Issue,No,High,Resolved,9.0,2,No,1
+EOA-0414,2026-10-08,2026-10-14,Oct,South,Account Update,Prepayment,Tariff Query,No,High,Resolved,6.0,2,No,1
+EOA-0415,2026-03-09,2026-03-12,Mar,South,Account Update,Prepayment,Tariff Query,No,High,Resolved,3.0,2,No,1
+EOA-0416,2026-09-03,2026-09-08,Sep,Scotland,Meter Reading,Standard,No Issue,No,Medium,Resolved,5.0,5,Yes,1
+EOA-0417,2026-09-25,2026-09-28,Sep,South,Home Move,Standard,Final Bill Delay,No,Low,Resolved,3.0,7,Yes,3
+EOA-0418,2026-02-01,2026-02-02,Feb,Wales,Meter Reading,Standard,Final Bill Delay,No,Medium,Resolved,1.0,5,Yes,4
+EOA-0419,2026-11-28,,Nov,South,Meter Reading,Prepayment,Estimated Read,Yes,Medium,Open,,5,No,3
+EOA-0420,2026-01-25,,Jan,South,Account Update,Standard,Final Bill Delay,No,High,Escalated,,2,No,2
+EOA-0421,2026-11-14,2026-11-18,Nov,Wales,Account Update,Prepayment,No Issue,No,Low,Resolved,4.0,7,Yes,1
+EOA-0422,2026-11-05,2026-11-07,Nov,Wales,Home Move,Standard,Tariff Query,No,Low,Resolved,2.0,7,Yes,3
+EOA-0423,2026-07-13,2026-07-20,Jul,Midlands,Home Move,Standard,Final Bill Delay,No,Low,Resolved,7.0,7,Yes,3
+EOA-0424,2026-03-20,2026-03-24,Mar,Wales,Account Update,Smart Meter,Account Transfer,No,Medium,Resolved,4.0,5,Yes,1
+EOA-0425,2026-02-07,2026-02-15,Feb,Wales,Payment Support,Smart Meter,Final Bill Delay,Yes,Low,Resolved,8.0,7,No,1
+EOA-0426,2026-02-17,2026-02-21,Feb,Scotland,Billing Query,Prepayment,No Issue,No,Medium,Resolved,4.0,5,Yes,2
+EOA-0427,2026-11-29,,Nov,Wales,Home Move,Standard,Tariff Query,No,Low,Open,,7,No,1
+EOA-0428,2026-01-21,,Jan,Wales,Meter Reading,Smart Meter,Final Bill Delay,No,High,Escalated,,2,No,2
+EOA-0429,2026-09-21,,Sep,Wales,Payment Support,Standard,Final Bill Delay,No,Low,Open,,7,No,2
+EOA-0430,2026-02-19,2026-02-27,Feb,Scotland,Home Move,Standard,No Issue,No,Medium,Resolved,8.0,5,No,2
+EOA-0431,2026-04-16,,Apr,Midlands,Meter Reading,Standard,Tariff Query,No,High,Open,,2,No,3
+EOA-0432,2026-08-24,2026-08-27,Aug,Midlands,Payment Support,Smart Meter,Estimated Read,Yes,Low,Resolved,3.0,7,Yes,2
+EOA-0433,2026-07-28,2026-08-02,Jul,Wales,Billing Query,Standard,Account Transfer,No,Low,Resolved,5.0,7,Yes,1
+EOA-0434,2026-10-27,2026-10-31,Oct,South,Home Move,Smart Meter,No Issue,No,Low,Resolved,4.0,7,Yes,1
+EOA-0435,2026-07-15,2026-07-16,Jul,Wales,Billing Query,Smart Meter,Tariff Query,No,Medium,Resolved,1.0,5,Yes,1
+EOA-0436,2026-11-21,,Nov,South,Home Move,Standard,Tariff Query,No,High,Open,,2,No,2
+EOA-0437,2026-10-11,2026-10-13,Oct,North,Account Update,Smart Meter,Estimated Read,Yes,Low,Resolved,2.0,7,Yes,3
+EOA-0438,2026-04-18,2026-04-21,Apr,Midlands,Payment Support,Prepayment,No Issue,No,Low,Resolved,3.0,7,Yes,1
+EOA-0439,2026-05-10,,May,Wales,Home Move,Smart Meter,Estimated Read,Yes,Medium,Open,,5,No,4
+EOA-0440,2026-11-27,2026-11-28,Nov,Midlands,Meter Reading,Prepayment,Final Bill Delay,No,Low,Resolved,1.0,7,Yes,1
+EOA-0441,2026-05-01,2026-05-05,May,Wales,Home Move,Standard,Account Transfer,No,High,Resolved,4.0,2,No,1
+EOA-0442,2026-10-17,2026-10-20,Oct,Scotland,Meter Reading,Smart Meter,Tariff Query,No,High,Resolved,3.0,2,No,2
+EOA-0443,2026-07-04,2026-07-05,Jul,Midlands,Home Move,Prepayment,Tariff Query,No,High,Resolved,1.0,2,Yes,1
+EOA-0444,2026-11-07,,Nov,North,Home Move,Prepayment,Final Bill Delay,No,Medium,Open,,5,No,3
+EOA-0445,2026-02-08,,Feb,North,Account Update,Prepayment,No Issue,No,Medium,Open,,5,No,1
+EOA-0446,2026-05-14,,May,Midlands,Meter Reading,Prepayment,No Issue,No,Medium,Open,,5,No,1
+EOA-0447,2026-05-29,2026-06-04,May,Wales,Home Move,Prepayment,Account Transfer,No,Low,Resolved,6.0,7,Yes,1
+EOA-0448,2026-03-26,2026-03-27,Mar,Midlands,Payment Support,Prepayment,Estimated Read,Yes,Low,Resolved,1.0,7,Yes,2
+EOA-0449,2026-09-05,2026-09-09,Sep,Midlands,Account Update,Prepayment,Estimated Read,Yes,Medium,Resolved,4.0,5,Yes,3
+EOA-0450,2026-07-04,2026-07-08,Jul,South,Billing Query,Prepayment,No Issue,No,High,Resolved,4.0,2,No,1
+EOA-0451,2026-05-15,2026-05-16,May,South,Meter Reading,Smart Meter,Account Transfer,Yes,Low,Resolved,1.0,7,Yes,1
+EOA-0452,2026-04-25,2026-04-26,Apr,Midlands,Billing Query,Smart Meter,Final Bill Delay,No,High,Resolved,1.0,2,Yes,2
+EOA-0453,2026-03-26,2026-04-01,Mar,Midlands,Billing Query,Smart Meter,Account Transfer,No,Low,Resolved,6.0,7,Yes,2
+EOA-0454,2026-06-19,2026-06-26,Jun,North,Payment Support,Standard,Account Transfer,Yes,Medium,Resolved,7.0,5,No,3
+EOA-0455,2026-10-21,,Oct,Midlands,Meter Reading,Prepayment,Estimated Read,Yes,Medium,Open,,5,No,3
+EOA-0456,2026-07-27,2026-08-01,Jul,Scotland,Meter Reading,Prepayment,Account Transfer,No,Low,Resolved,5.0,7,Yes,1
+EOA-0457,2026-08-30,2026-09-04,Aug,Midlands,Account Update,Prepayment,Estimated Read,Yes,Medium,Resolved,5.0,5,Yes,3
+EOA-0458,2026-09-19,2026-09-20,Sep,North,Billing Query,Standard,Tariff Query,No,Low,Resolved,1.0,7,Yes,1
+EOA-0459,2026-04-14,,Apr,Midlands,Meter Reading,Smart Meter,No Issue,No,Medium,Open,,5,No,2
+EOA-0460,2026-11-11,2026-11-18,Nov,Wales,Meter Reading,Standard,No Issue,No,Medium,Resolved,7.0,5,No,2
+EOA-0461,2026-11-29,2026-11-30,Nov,Scotland,Billing Query,Smart Meter,Final Bill Delay,No,High,Resolved,1.0,2,Yes,3
+EOA-0462,2026-10-29,2026-11-01,Oct,North,Payment Support,Smart Meter,No Issue,No,Medium,Resolved,3.0,5,Yes,2
+EOA-0463,2026-11-03,2026-11-08,Nov,North,Account Update,Smart Meter,Final Bill Delay,No,Low,Resolved,5.0,7,Yes,1
+EOA-0464,2026-04-16,2026-04-19,Apr,Scotland,Meter Reading,Prepayment,Final Bill Delay,No,Low,Resolved,3.0,7,Yes,2
+EOA-0465,2026-07-07,2026-07-08,Jul,Wales,Meter Reading,Prepayment,No Issue,No,Low,Resolved,1.0,7,Yes,1
+EOA-0466,2026-09-05,2026-09-09,Sep,Midlands,Billing Query,Smart Meter,Final Bill Delay,No,Low,Resolved,4.0,7,Yes,1
+EOA-0467,2026-03-24,,Mar,Scotland,Home Move,Prepayment,Account Transfer,No,Medium,Open,,5,No,1
+EOA-0468,2026-01-03,2026-01-07,Jan,Wales,Payment Support,Standard,Tariff Query,No,Medium,Resolved,4.0,5,Yes,1
+EOA-0469,2026-07-16,2026-07-23,Jul,Midlands,Account Update,Prepayment,Final Bill Delay,No,Medium,Resolved,7.0,5,No,4
+EOA-0470,2026-09-11,,Sep,South,Billing Query,Standard,Estimated Read,Yes,Medium,Open,,5,No,3
+EOA-0471,2026-01-18,2026-01-21,Jan,Midlands,Payment Support,Standard,Account Transfer,No,Medium,Resolved,3.0,5,Yes,1
+EOA-0472,2026-05-22,2026-05-23,May,North,Payment Support,Prepayment,Final Bill Delay,Yes,Low,Resolved,1.0,7,Yes,2
+EOA-0473,2026-05-26,2026-05-31,May,Scotland,Payment Support,Smart Meter,Account Transfer,No,Medium,Resolved,5.0,5,Yes,1
+EOA-0474,2026-10-22,2026-10-24,Oct,North,Home Move,Prepayment,Estimated Read,Yes,Medium,Resolved,2.0,5,Yes,2
+EOA-0475,2026-05-12,2026-05-19,May,South,Account Update,Smart Meter,Tariff Query,No,Medium,Resolved,7.0,5,No,1
+EOA-0476,2026-08-24,2026-08-25,Aug,Midlands,Account Update,Smart Meter,No Issue,No,Medium,Resolved,1.0,5,Yes,2
+EOA-0477,2026-07-31,,Jul,South,Account Update,Standard,Account Transfer,No,Low,Open,,7,No,2
+EOA-0478,2026-10-11,,Oct,Midlands,Account Update,Smart Meter,Account Transfer,No,Low,Open,,7,No,2
+EOA-0479,2026-04-13,2026-04-20,Apr,North,Billing Query,Standard,Final Bill Delay,No,Low,Resolved,7.0,7,Yes,1
+EOA-0480,2026-02-10,,Feb,Wales,Meter Reading,Smart Meter,Tariff Query,No,Medium,Open,,5,No,2
+EOA-0481,2026-09-10,2026-09-15,Sep,Scotland,Account Update,Standard,No Issue,No,Medium,Resolved,5.0,5,Yes,1
+EOA-0482,2026-10-23,,Oct,South,Home Move,Smart Meter,Account Transfer,Yes,Low,Escalated,,7,No,1
+EOA-0483,2026-03-31,2026-04-08,Mar,Scotland,Billing Query,Prepayment,Estimated Read,Yes,Medium,Resolved,8.0,5,No,2
+EOA-0484,2026-02-21,2026-02-26,Feb,South,Billing Query,Standard,Account Transfer,No,Low,Resolved,5.0,7,Yes,2
+EOA-0485,2026-09-13,2026-09-15,Sep,Wales,Billing Query,Prepayment,Final Bill Delay,No,Medium,Resolved,2.0,5,Yes,3
+EOA-0486,2026-04-28,2026-05-03,Apr,Midlands,Payment Support,Smart Meter,Tariff Query,No,Medium,Resolved,5.0,5,Yes,1
+EOA-0487,2026-01-05,,Jan,South,Home Move,Smart Meter,Account Transfer,No,High,Open,,2,No,1
+EOA-0488,2026-10-15,2026-10-16,Oct,North,Payment Support,Smart Meter,Estimated Read,Yes,Low,Resolved,1.0,7,Yes,2
+EOA-0489,2026-06-21,,Jun,Scotland,Billing Query,Standard,Final Bill Delay,No,Medium,Open,,5,No,3
+EOA-0490,2026-06-29,2026-07-02,Jun,South,Account Update,Smart Meter,No Issue,No,Low,Resolved,3.0,7,Yes,1
+EOA-0491,2026-09-19,2026-09-23,Sep,Midlands,Billing Query,Prepayment,Tariff Query,No,High,Resolved,4.0,2,No,3
+EOA-0492,2026-06-22,,Jun,South,Billing Query,Prepayment,Account Transfer,Yes,Low,Open,,7,No,1
+EOA-0493,2026-05-17,,May,Wales,Meter Reading,Prepayment,Final Bill Delay,No,High,Open,,2,No,3
+EOA-0494,2026-08-19,2026-08-20,Aug,North,Billing Query,Standard,Estimated Read,Yes,Low,Resolved,1.0,7,Yes,1
+EOA-0495,2026-03-27,2026-04-04,Mar,Wales,Billing Query,Standard,Estimated Read,Yes,High,Resolved,8.0,2,No,3
+EOA-0496,2026-02-23,,Feb,South,Billing Query,Smart Meter,Estimated Read,Yes,Medium,Open,,5,No,2
+EOA-0497,2026-11-17,2026-11-23,Nov,Scotland,Home Move,Prepayment,Account Transfer,No,Low,Resolved,6.0,7,Yes,3
+EOA-0498,2026-05-20,2026-05-22,May,Wales,Meter Reading,Smart Meter,Estimated Read,Yes,High,Resolved,2.0,2,Yes,1
+EOA-0499,2026-09-26,2026-09-29,Sep,Scotland,Meter Reading,Smart Meter,Account Transfer,No,High,Resolved,3.0,2,No,2
+EOA-0500,2026-03-21,,Mar,South,Billing Query,Smart Meter,Estimated Read,Yes,Medium,Open,,5,No,3
+EOA-0501,2026-08-29,2026-09-01,Aug,Wales,Meter Reading,Standard,Tariff Query,No,Medium,Resolved,3.0,5,Yes,3
+EOA-0502,2026-01-04,2026-01-08,Jan,Scotland,Meter Reading,Smart Meter,Estimated Read,Yes,High,Resolved,4.0,2,No,4
+EOA-0503,2026-04-23,,Apr,South,Billing Query,Prepayment,Final Bill Delay,No,Low,Open,,7,No,3
+EOA-0504,2026-09-30,2026-10-01,Sep,South,Payment Support,Prepayment,Final Bill Delay,No,High,Resolved,1.0,2,Yes,1
+EOA-0505,2026-11-15,,Nov,North,Billing Query,Smart Meter,Final Bill Delay,Yes,Low,Escalated,,7,No,1
+EOA-0506,2026-05-18,2026-05-24,May,Scotland,Home Move,Smart Meter,Final Bill Delay,No,Low,Resolved,6.0,7,Yes,2
+EOA-0507,2026-08-26,2026-08-31,Aug,Scotland,Meter Reading,Standard,Estimated Read,Yes,Low,Resolved,5.0,7,Yes,3
+EOA-0508,2026-10-06,,Oct,Midlands,Billing Query,Smart Meter,Estimated Read,Yes,Medium,Open,,5,No,3
+EOA-0509,2026-08-15,2026-08-18,Aug,Scotland,Billing Query,Prepayment,No Issue,No,Low,Resolved,3.0,7,Yes,1
+EOA-0510,2026-06-09,2026-06-12,Jun,Scotland,Account Update,Prepayment,Estimated Read,Yes,Medium,Resolved,3.0,5,Yes,2
+EOA-0511,2026-06-02,2026-06-06,Jun,Midlands,Home Move,Smart Meter,No Issue,No,High,Resolved,4.0,2,No,1
+EOA-0512,2026-10-27,2026-10-30,Oct,South,Home Move,Standard,Tariff Query,No,Low,Resolved,3.0,7,Yes,1
+EOA-0513,2026-05-08,,May,North,Home Move,Standard,Estimated Read,Yes,Medium,Escalated,,5,No,2
+EOA-0514,2026-07-02,2026-07-07,Jul,South,Meter Reading,Smart Meter,Tariff Query,No,Medium,Resolved,5.0,5,Yes,4
+EOA-0515,2026-04-09,2026-04-17,Apr,Wales,Home Move,Prepayment,Final Bill Delay,No,Medium,Resolved,8.0,5,No,3
+EOA-0516,2026-09-08,2026-09-12,Sep,Wales,Home Move,Standard,Estimated Read,Yes,Low,Resolved,4.0,7,Yes,4
+EOA-0517,2026-02-05,2026-02-06,Feb,Midlands,Meter Reading,Standard,Final Bill Delay,No,Medium,Resolved,1.0,5,Yes,3
+EOA-0518,2026-11-14,2026-11-17,Nov,Wales,Payment Support,Prepayment,Tariff Query,No,Low,Resolved,3.0,7,Yes,1
+EOA-0519,2026-09-12,2026-09-16,Sep,North,Payment Support,Standard,Estimated Read,Yes,Low,Resolved,4.0,7,Yes,3
+EOA-0520,2026-03-08,2026-03-16,Mar,Scotland,Home Move,Prepayment,Estimated Read,Yes,Low,Resolved,8.0,7,No,3
+EOA-0521,2026-09-08,2026-09-12,Sep,Midlands,Meter Reading,Prepayment,Tariff Query,No,Low,Resolved,4.0,7,Yes,1
+EOA-0522,2026-09-09,2026-09-11,Sep,South,Account Update,Prepayment,Tariff Query,No,Medium,Resolved,2.0,5,Yes,2
+EOA-0523,2026-01-30,2026-02-01,Jan,North,Payment Support,Standard,Final Bill Delay,No,Low,Resolved,2.0,7,Yes,4
+EOA-0524,2026-04-29,2026-05-02,Apr,Wales,Meter Reading,Smart Meter,Estimated Read,Yes,Medium,Resolved,3.0,5,Yes,2
+EOA-0525,2026-02-24,2026-02-27,Feb,Wales,Payment Support,Smart Meter,Account Transfer,No,Medium,Resolved,3.0,5,Yes,1
+EOA-0526,2026-09-16,2026-09-19,Sep,South,Billing Query,Smart Meter,Estimated Read,Yes,High,Resolved,3.0,2,No,3
+EOA-0527,2026-07-31,2026-08-03,Jul,South,Payment Support,Smart Meter,Final Bill Delay,No,Medium,Resolved,3.0,5,Yes,2
+EOA-0528,2026-08-20,,Aug,South,Billing Query,Standard,Final Bill Delay,No,Medium,Escalated,,5,No,1
+EOA-0529,2026-06-03,,Jun,South,Account Update,Prepayment,Estimated Read,Yes,Low,Open,,7,No,2
+EOA-0530,2026-09-19,2026-09-22,Sep,Wales,Meter Reading,Standard,No Issue,No,Low,Resolved,3.0,7,Yes,2
+EOA-0531,2026-04-30,2026-05-04,Apr,Scotland,Billing Query,Standard,Final Bill Delay,No,Medium,Resolved,4.0,5,Yes,3
+EOA-0532,2026-09-07,,Sep,Wales,Payment Support,Smart Meter,Tariff Query,No,Medium,Open,,5,No,1
+EOA-0533,2026-02-10,,Feb,North,Payment Support,Standard,No Issue,No,Low,Open,,7,No,3
+EOA-0534,2026-11-05,2026-11-07,Nov,South,Account Update,Prepayment,Account Transfer,No,Medium,Resolved,2.0,5,Yes,1
+EOA-0535,2026-04-24,,Apr,Scotland,Home Move,Smart Meter,Tariff Query,No,High,Escalated,,2,No,1
+EOA-0536,2026-07-21,2026-07-25,Jul,Scotland,Home Move,Prepayment,Final Bill Delay,No,Medium,Resolved,4.0,5,Yes,2
+EOA-0537,2026-03-08,2026-03-15,Mar,Wales,Payment Support,Standard,Account Transfer,No,Low,Resolved,7.0,7,Yes,1
+EOA-0538,2026-05-05,,May,Scotland,Home Move,Smart Meter,Tariff Query,No,Low,Escalated,,7,No,1
+EOA-0539,2026-07-07,2026-07-09,Jul,Scotland,Billing Query,Prepayment,Final Bill Delay,No,Medium,Resolved,2.0,5,Yes,5
+EOA-0540,2026-03-16,2026-03-22,Mar,North,Billing Query,Standard,No Issue,No,Low,Resolved,6.0,7,Yes,3
+EOA-0541,2026-11-14,2026-11-18,Nov,North,Account Update,Smart Meter,No Issue,No,Medium,Resolved,4.0,5,Yes,1
+EOA-0542,2026-04-18,2026-04-19,Apr,Midlands,Payment Support,Prepayment,Estimated Read,Yes,Medium,Resolved,1.0,5,Yes,2
+EOA-0543,2026-01-10,2026-01-16,Jan,South,Billing Query,Standard,No Issue,No,Medium,Resolved,6.0,5,No,2
+EOA-0544,2026-08-27,2026-09-02,Aug,North,Meter Reading,Standard,Estimated Read,Yes,Low,Resolved,6.0,7,Yes,1
+EOA-0545,2026-05-30,2026-06-04,May,Wales,Account Update,Prepayment,Tariff Query,No,Low,Resolved,5.0,7,Yes,1
+EOA-0546,2026-02-15,,Feb,South,Home Move,Smart Meter,Account Transfer,Yes,Medium,Escalated,,5,No,1
+EOA-0547,2026-07-21,2026-07-28,Jul,Wales,Payment Support,Smart Meter,Estimated Read,Yes,Medium,Resolved,7.0,5,No,1
+EOA-0548,2026-02-01,,Feb,Wales,Meter Reading,Smart Meter,No Issue,Yes,High,Open,,2,No,4
+EOA-0549,2026-04-26,2026-04-27,Apr,Midlands,Home Move,Smart Meter,No Issue,No,Medium,Resolved,1.0,5,Yes,3
+EOA-0550,2026-05-04,2026-05-07,May,Wales,Meter Reading,Prepayment,Final Bill Delay,No,Low,Resolved,3.0,7,Yes,2
+EOA-0551,2026-04-14,2026-04-24,Apr,Midlands,Account Update,Prepayment,Final Bill Delay,No,Medium,Resolved,10.0,5,No,5
+EOA-0552,2026-10-17,,Oct,North,Account Update,Smart Meter,Final Bill Delay,No,Medium,Escalated,,5,No,2
+EOA-0553,2026-07-31,,Jul,South,Account Update,Standard,Final Bill Delay,No,Medium,Open,,5,No,4
+EOA-0554,2026-04-07,2026-04-11,Apr,Midlands,Home Move,Prepayment,Estimated Read,Yes,Medium,Resolved,4.0,5,Yes,3
+EOA-0555,2026-04-29,,Apr,Scotland,Billing Query,Prepayment,Estimated Read,Yes,Low,Open,,7,No,3
+EOA-0556,2026-11-29,2026-12-07,Nov,North,Billing Query,Smart Meter,No Issue,No,Medium,Resolved,8.0,5,No,3
+EOA-0557,2026-07-31,2026-08-05,Jul,Wales,Billing Query,Smart Meter,Tariff Query,No,Low,Resolved,5.0,7,Yes,2
+EOA-0558,2026-06-16,,Jun,Scotland,Account Update,Prepayment,No Issue,No,Low,Open,,7,No,1
+EOA-0559,2026-06-10,2026-06-12,Jun,North,Billing Query,Smart Meter,No Issue,Yes,Medium,Resolved,2.0,5,Yes,1
+EOA-0560,2026-08-22,2026-08-23,Aug,Wales,Payment Support,Smart Meter,Estimated Read,Yes,High,Resolved,1.0,2,Yes,3
+EOA-0561,2026-09-22,2026-09-29,Sep,Midlands,Payment Support,Smart Meter,No Issue,No,Low,Resolved,7.0,7,Yes,1
+EOA-0562,2026-05-31,2026-06-06,May,Wales,Meter Reading,Standard,Estimated Read,Yes,Medium,Resolved,6.0,5,No,1
+EOA-0563,2026-04-03,2026-04-05,Apr,Wales,Payment Support,Prepayment,No Issue,No,Medium,Resolved,2.0,5,Yes,2
+EOA-0564,2026-04-14,2026-04-18,Apr,North,Account Update,Standard,Estimated Read,Yes,Low,Resolved,4.0,7,Yes,2
+EOA-0565,2026-02-28,2026-03-03,Feb,Midlands,Payment Support,Smart Meter,Account Transfer,No,Low,Resolved,3.0,7,Yes,1
+EOA-0566,2026-10-09,2026-10-13,Oct,Midlands,Billing Query,Prepayment,Tariff Query,No,High,Resolved,4.0,2,No,1
+EOA-0567,2026-01-27,2026-01-30,Jan,Midlands,Billing Query,Standard,Final Bill Delay,No,Medium,Resolved,3.0,5,Yes,2
+EOA-0568,2026-11-15,2026-11-20,Nov,Scotland,Payment Support,Standard,Estimated Read,Yes,Medium,Resolved,5.0,5,Yes,1
+EOA-0569,2026-04-22,2026-04-25,Apr,Wales,Meter Reading,Prepayment,Account Transfer,No,Low,Resolved,3.0,7,Yes,1
+EOA-0570,2026-10-13,2026-10-17,Oct,North,Payment Support,Prepayment,Estimated Read,Yes,Low,Resolved,4.0,7,Yes,3
+EOA-0571,2026-10-23,2026-10-26,Oct,Wales,Payment Support,Prepayment,Final Bill Delay,No,High,Resolved,3.0,2,No,3
+EOA-0572,2026-11-01,2026-11-05,Nov,South,Meter Reading,Smart Meter,Account Transfer,No,High,Resolved,4.0,2,No,1
+EOA-0573,2026-07-14,2026-07-17,Jul,South,Payment Support,Prepayment,Tariff Query,No,Medium,Resolved,3.0,5,Yes,1
+EOA-0574,2026-07-31,2026-08-04,Jul,Scotland,Meter Reading,Prepayment,Tariff Query,No,Medium,Resolved,4.0,5,Yes,1
+EOA-0575,2026-11-06,2026-11-09,Nov,South,Account Update,Standard,No Issue,No,Low,Resolved,3.0,7,Yes,2
+EOA-0576,2026-11-11,2026-11-17,Nov,Midlands,Meter Reading,Standard,Account Transfer,No,Medium,Resolved,6.0,5,No,2
+EOA-0577,2026-03-02,,Mar,South,Home Move,Smart Meter,Account Transfer,No,Low,Open,,7,No,2
+EOA-0578,2026-10-14,2026-10-18,Oct,South,Payment Support,Prepayment,Estimated Read,Yes,Medium,Resolved,4.0,5,Yes,2
+EOA-0579,2026-10-09,2026-10-14,Oct,North,Billing Query,Standard,Estimated Read,Yes,Medium,Resolved,5.0,5,Yes,2
+EOA-0580,2026-04-10,,Apr,Midlands,Billing Query,Smart Meter,Final Bill Delay,No,Medium,Open,,5,No,1
+EOA-0581,2026-03-21,2026-03-26,Mar,Wales,Meter Reading,Smart Meter,No Issue,No,Medium,Resolved,5.0,5,Yes,1
+EOA-0582,2026-10-17,2026-10-20,Oct,South,Payment Support,Standard,Final Bill Delay,No,Medium,Resolved,3.0,5,Yes,1
+EOA-0583,2026-03-18,2026-03-24,Mar,Scotland,Billing Query,Standard,Estimated Read,Yes,High,Resolved,6.0,2,No,1
+EOA-0584,2026-11-01,,Nov,Midlands,Home Move,Smart Meter,Tariff Query,No,Low,Open,,7,No,1
+EOA-0585,2026-08-20,2026-08-25,Aug,North,Payment Support,Smart Meter,Final Bill Delay,No,Medium,Resolved,5.0,5,Yes,3
+EOA-0586,2026-09-17,2026-09-22,Sep,South,Home Move,Standard,Account Transfer,No,Medium,Resolved,5.0,5,Yes,1
+EOA-0587,2026-02-20,2026-02-21,Feb,Wales,Payment Support,Standard,No Issue,No,Medium,Resolved,1.0,5,Yes,1
+EOA-0588,2026-01-03,,Jan,South,Billing Query,Smart Meter,Estimated Read,Yes,Medium,Open,,5,No,3
+EOA-0589,2026-01-24,2026-01-28,Jan,Midlands,Home Move,Standard,Tariff Query,No,Medium,Resolved,4.0,5,Yes,1
+EOA-0590,2026-05-27,2026-06-01,May,Wales,Billing Query,Prepayment,Final Bill Delay,Yes,Low,Resolved,5.0,7,Yes,3
+EOA-0591,2026-09-21,2026-09-29,Sep,Midlands,Home Move,Standard,Account Transfer,No,Medium,Resolved,8.0,5,No,1
+EOA-0592,2026-06-09,2026-06-10,Jun,North,Meter Reading,Standard,Final Bill Delay,No,Low,Resolved,1.0,7,Yes,3
+EOA-0593,2026-08-07,2026-08-10,Aug,South,Billing Query,Standard,Tariff Query,No,High,Resolved,3.0,2,No,1
+EOA-0594,2026-10-01,2026-10-09,Oct,North,Home Move,Smart Meter,No Issue,No,Medium,Resolved,8.0,5,No,2
+EOA-0595,2026-06-08,2026-06-13,Jun,South,Meter Reading,Smart Meter,Tariff Query,No,Medium,Resolved,5.0,5,Yes,3
+EOA-0596,2026-04-04,,Apr,South,Meter Reading,Smart Meter,Tariff Query,No,Medium,Open,,5,No,2
+EOA-0597,2026-08-25,2026-08-30,Aug,North,Payment Support,Smart Meter,Final Bill Delay,No,Low,Resolved,5.0,7,Yes,1
+EOA-0598,2026-10-12,2026-10-18,Oct,Scotland,Meter Reading,Smart Meter,Tariff Query,No,Medium,Resolved,6.0,5,No,1
+EOA-0599,2026-02-03,,Feb,South,Billing Query,Prepayment,Tariff Query,No,Medium,Open,,5,No,1
+EOA-0600,2026-05-01,2026-05-06,May,South,Home Move,Prepayment,Tariff Query,No,Medium,Resolved,5.0,5,Yes,1
